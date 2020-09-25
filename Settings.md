@@ -15,6 +15,11 @@ Wether the Captive System and AI-Anti-Bailing measurements should be used. When 
 * checkbox, activated if checked, active by default
 * saved as `FSCL_captiveSystem`
 
+### Enable ejection of passengers
+If enabled passengers of the aircraft can get eject out of the aircraft when impacting the ground. This needs to be enable for the ejection system to be activated.
+* checkbox, activated if checked, active by default
+* saved as `FSCL_ejectionSystem`
+
 ### Propability of ejection in %
 The propability with which a passenger is ejected when impact if force full enough (in %). Don't use too high propabilities as conditions are evaluated 10 times a second!
 * from 0 to 100, default 33
