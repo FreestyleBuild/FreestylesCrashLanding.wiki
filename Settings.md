@@ -14,3 +14,18 @@ The threshold for the damage saved in the `FSCL_state` variable. Aircraft can ta
 Wether the Captive System and AI-Anti-Bailing measurements should be used. When deactivated AI will eject from crashing helicopter mid air and enemies will continue to fire on the aircraft.
 * checkbox, activated if checked, active by default
 * saved as `FSCL_captiveSystem`
+
+### Propability of ejection in %
+The propability with which a passenger is ejected when impact if force full enough (in %). Don't use too high propabilities as conditions are evaluated 10 times a second!
+* from 0 to 100, default 33
+* saved as `FSCL_ejectionProp`
+
+### G-Force Thresholds
+Minimal strength of G-Forces required to eject passengers. Some trial and error may be required to find appropriate values.
+* from 1 to 100, default 5
+* saved as `FSCL_gForceThreshold`
+
+### Debug
+Enables certain debug outputs of the scripts. Only for development purposes, do not use for while playing.
+* checkbox, activated if checked, inactive by default
+* saved as `FSCL_debug`
