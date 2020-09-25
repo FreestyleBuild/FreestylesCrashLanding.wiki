@@ -51,3 +51,8 @@ It performs following actions:
 The reset damage functionality checkes wether the aircraft was repaired after taking damage, by saving the damage value once it is called and waiting until the damage value drops below the saved value. If this occurs the `FSCL_effects` variable is set to `false` and the captive state is resetted.
 
 This is done by the `fnc_resetDamage.sqf` script, compiles as `FSCL_fnc_resetDamage`.
+
+## Impact Ejection
+Passengers are ejected, when aircraft hits the ground, depending on the ejection propability settings and the G-force threshold. Upon ejection they are redered unconscious for 2 seconds to enable a ragdoll effect. Be aware that the G-force calculation is simplyfied and just calculates the accelaration of the aircraft, not the G-forces along an specific axis.
+
+This is done by the `fnc_impactEjection.sqf` script, compiles as `FSCL_fnc_impactEjection`.
