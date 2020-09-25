@@ -23,6 +23,7 @@ It performs following actions:
   * increase `FSCL_state` instead
   * set `FSCL_effects` to `true`
   * if `FSCL_captiveSystem` is `true` spawn `FSCL_fnc_activateCaptive`
+  * if `FSCL_ejectionSystem` is `true` spawn `FSCL_fnc_impactEjection`
   * spawn `FSCL_fnc_resetDamage`
   * remote execute `FSCL_fnc_effects`  
 * if damage is not lethal or directed at hit points other then structural, apply damage as usual
