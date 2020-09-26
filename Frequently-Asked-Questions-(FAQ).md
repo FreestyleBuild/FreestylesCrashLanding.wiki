@@ -9,7 +9,6 @@ Yes both, client and server, need to have the mod loaded. For this purpose the m
 
 # There is some weird behaviour with the Vehicle Respawn Module, any fix?
 Yes just follow these steps:
-When using vehicle respawn modules make sure to add configure them like this:
 1. set Wreck to 'Delete'
 2. set Respawn Delay to anything other than 0
 3. set Respawn when Diasbled to 'Diasabled'
