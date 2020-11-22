@@ -15,6 +15,11 @@ Wether the Captive System and AI-Anti-Bailing measurements should be used. When 
 * checkbox, activated if checked, active by default
 * saved as `FSCL_captiveSystem`
 
+### Ignore vehicles with no players in them
+Ignore vehicles with no players in them
+* checkbox, activated if checked, active by default
+* saved as `FSCL_ignoreNonPlayerVehicles`
+
 ### Enable ejection of passengers
 If enabled passengers of the aircraft can get eject out of the aircraft when impacting the ground. This needs to be enable for the ejection system to be activated.
 * checkbox, activated if checked, active by default
