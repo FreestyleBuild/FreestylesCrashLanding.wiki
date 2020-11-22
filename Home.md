@@ -6,4 +6,6 @@ This wiki includes details on how the mod functions, explainations on how to use
 
 
 Many thanks to everyone who provided or still provides feedback on this mod. It is really appreciated!
-And special thanks to Steam Usser @Brazzer for rewriting and restructuring large protions of the mod into the current structure!
+And special thanks to Steam User @Brazzer for rewriting and restructuring large protions of the mod into the current structure!
+Thanks also to Steam User @Captain828 for providing code for the new player vehicles only option.
+
